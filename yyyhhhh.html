@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevHamz Dashboard</title>
+    <link rel="stylesheet" href="yyyhhhh.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <aside class="sidebar">
+        <div class="logo">Dev<span>Hamz</span></div>
+        <nav>
+          <ul class="activ">
+            <li class="active">Overview</li>
+            <li>Employee Management</li>
+            <li>Attendance</li>
+            <li>Leave</li>
+            <li>Payroll</li>
+            <li>Settings</li>
+            <li>Report</li>
+          </ul>
+        </nav>
+        <button class="logout-btn">Logout</button>
+      </aside>
+
+      <main class="main-content">
+        <header class="top-bar">
+          <div class="search-box">
+            <input type="text" placeholder="Search..." />
+          </div>
+          <div class="user-profile">
+            <div class="user-info">
+              <strong>Hamraz</strong>
+              <span>UX Designer</span>
+            </div>
+            <img src="HAMZAH.jpg" alt="User" class="avatar" />
+          </div>
+        </header>
+
+        <div class="grid-container">
+          <div class="card welcome-widget">
+            <div class="date-info">
+              <span>21 September 2022</span>
+              <h1>Today</h1>
+            </div>
+            <div class="status-badge">Present-on time</div>
+            <div class="entry-time">
+              <small>Entry Time</small>
+              <h2>10:11 AM</h2>
+            </div>
+          </div>
+
+          <div class="card calendar-widget">
+            <h3>Personal Calendar</h3>
+            <div class="calendar-header">September 2022</div>
+          </div>
+
+          <div class="card approval-widget">
+            <h3>Approval</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>DATE OF APPLICATION</th>
+                  <th>APPLICATION TYPE</th>
+                  <th>DURATION</th>
+                  <th>STATUS</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>03/07/2021</td>
+                  <td>Casual leave</td>
+                  <td>02 (05-06 Jul)</td>
+                  <td><span class="status pending">Pending</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="card attendance-chart">
+            <h3>Attendance statistic</h3>
+            <div class="chart-container"></div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
